@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/nivds08/LeetCode/tree/master/0001-two-sum) |
 | [0042-trapping-rain-water](https://github.com/nivds08/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/nivds08/LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/nivds08/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/nivds08/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/nivds08/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/nivds08/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -38,6 +39,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/nivds08/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/nivds08/LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/nivds08/LeetCode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/nivds08/LeetCode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/nivds08/LeetCode/tree/master/0509-fibonacci-number) |
 ## Stack
@@ -111,4 +113,8 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/nivds08/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/nivds08/LeetCode/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
