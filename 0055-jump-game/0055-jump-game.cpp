@@ -8,7 +8,7 @@ public:
         }
 
         for(int i = 0; i < nums.size()-1; i++) {
-            if (i > left) return false; 
+            if(i > left) return false;
             left = max(left, i + nums[i]);
 
             if(left >= nums.size()-1) {
